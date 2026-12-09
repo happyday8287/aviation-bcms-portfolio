@@ -1,0 +1,5 @@
+Activity ID,Business Activity,Output,Impact,MTPD Hours,RTO Hours,RPO Hours,Priority
+BIA-01,New-Hire Security Onboarding,Completed onboarding cohort,Training delays and operational impact,48,24,,1
+BIA-02,Compliance and Training Records,Accurate completion records,Inability to demonstrate training completion,48,24,4,1
+BIA-03,Annual Online Recurrent Training,Completed online training,Missed training deadlines,120,48,24,2
+BIA-04,Courseware and Administration,Approved training materials,Delay in courseware updates,336,168,24,3
