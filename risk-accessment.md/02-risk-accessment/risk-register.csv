@@ -1,8 +1,0 @@
-Risk ID,Disruption Scenario,Affected Activity,Likelihood,Impact,Risk Score,Proposed Treatment,Owner
-R-01,Regional instructor unavailable,New-hire onboarding,3,4,12,Cross-training and standby instructor arrangement,GRC Lead
-R-02,LMS outage or cyber incident,Annual recurrent training,3,5,15,Backup procedures and alternative approved training method,IT Leads
-R-03,Training records lost or corrupted,Compliance records,2,5,10,Secure backups and record reconciliation,IT Leads and GRC Lead
-R-04,Courseware update delayed,Courseware administration,3,3,9,Version control and documented review process,GRC Lead
-R-05,Cloud provider disruption,Online training,2,4,8,Review provider continuity arrangements,IT Leads
-R-06,Client facility unavailable,New-hire onboarding,2,4,8,Alternative approved training location,Managing Director
-R-07,Key personnel unavailable,Multiple activities,2,5,10,Cross-training and deputy arrangements,Managing Director
